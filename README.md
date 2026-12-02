@@ -2,8 +2,7 @@
 
 ---
 
-<img width="1524" height="2193" alt="Baskaboo" src="https://github.com/user-attachments/assets/c0d34faf-ebb4-414f-be08-24c503977fd3" />
-
+<img width="1512" height="1890" alt="Baskaboo 2" src="https://github.com/user-attachments/assets/cf45a754-c013-4f5d-a644-8a6641fa50aa" />
 
 ---
 
